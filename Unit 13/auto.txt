@@ -1,0 +1,10 @@
+Honda Accord 28000
+Toyota Camry 29000
+Ford Fusion 24000
+Honda Civic 25000
+Toyota Corolla 23000
+Nissan Altima 27000
+Ford Mustang 32000
+Kia Forte 21000
+Hyundai Elantra 22000
+Mazda CX5 31000
